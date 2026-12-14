@@ -1,0 +1,6 @@
+<svg width="120" height="120" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="60" cy="60" r="58" fill="#FBF9F6" stroke="#DDA88E" stroke-width="2"/>
+  <path d="M60 28 C58 40 54 50 48 60 C44 67 44 75 50 80 C55 84 65 84 70 80 C76 75 76 67 72 60 C66 50 62 40 60 28 Z" fill="#DDA88E"/>
+  <path d="M60 36 C59 44 56 51 52 58 C49 63 49 69 53 73 C57 76 63 76 67 73 C71 69 71 63 68 58 C64 51 61 44 60 36 Z" fill="#EBC5B3"/>
+  <text x="60" y="104" font-family="Playfair Display, serif" font-size="22" fill="#4A3326" text-anchor="middle" font-style="italic">NV</text>
+</svg>
